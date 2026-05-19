@@ -1,0 +1,28 @@
+name: linea-dotnet-react
+version: 1.0.0
+description: "Linea Solutions standard .NET 10 + React 19 + Azure SQL stack"
+speckit_version: ">=0.8.0"
+priority: 5
+author: "Linea Solutions AI Workgroup"
+
+# Extensions to auto-install with this preset
+extensions:
+  - azure-devops
+
+# Files provided by this preset
+artifacts:
+  - type: template
+    artifact: plan-template
+    file: templates/plan-template.md
+  - type: template
+    artifact: spec-template
+    file: templates/spec-template.md
+  - type: template
+    artifact: constitution-template
+    file: templates/constitution-template.md
+  - type: command
+    artifact: speckit.constitution
+    file: commands/speckit.constitution.md
+  - type: command
+    artifact: speckit.plan
+    file: commands/speckit.plan.md

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "catalog_name": "linea-presets",
+  "description": "Linea Solutions approved speckit presets",
+  "maintainer": "Linea Solutions AI Workgroup",
+  "presets": [
+    {
+      "name": "linea-dotnet-react",
+      "version": "1.0.0",
+      "description": "Linea Solutions standard .NET 10 + React 19 + Azure SQL stack with Azure DevOps integration",
+      "author": "Linea Solutions AI Workgroup",
+      "speckit_version": ">=0.8.0",
+      "tags": ["azure", "dotnet", "react", "sql", "enterprise"],
+      "url": "https://github.com/linea-solutions/speckit-presets/releases/download/linea-dotnet-react-v1.0.0/linea-dotnet-react.zip",
+      "checksum": "REPLACE_WITH_SHA256_AFTER_PACKAGING",
+      "homepage": "https://github.com/linea-solutions/speckit-presets/tree/main/linea-dotnet-react",
+      "changelog": "https://github.com/linea-solutions/speckit-presets/blob/main/linea-dotnet-react/CHANGELOG.md"
+    }
+  ]
+}
